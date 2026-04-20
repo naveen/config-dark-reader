@@ -1,0 +1,178 @@
+{
+    "schemeVersion": 2,
+    "enabled": true,
+    "fetchNews": true,
+    "theme": {
+        "mode": 1,
+        "brightness": 100,
+        "contrast": 100,
+        "grayscale": 0,
+        "sepia": 0,
+        "useFont": true,
+        "fontFamily": "Inconsolata",
+        "textStroke": 0,
+        "engine": "staticTheme",
+        "stylesheet": "/* Dark Reader Custom CSS - Bloomberg Terminal Style */\n/* Background: #262626, Links: #efa23c, Font: Inconsolata */\n\n/* AGGRESSIVE: Force colors on EVERYTHING */\n* {\n  font-family: Inconsolata, \"Courier New\", Consolas, monospace !important;\n  background-color: #262626 !important;\n  color: #e0e0e0 !important;\n}\n\n/* Root elements */\nhtml, body {\n  background-color: #262626 !important;\n  color: #e0e0e0 !important;\n}\n\n/* All container elements */\ndiv, section, article, main, aside, nav, header, footer,\np, span, ul, ol, li, dl, dt, dd, blockquote, figure, figcaption {\n  background-color: #262626 !important;\n  color: #e0e0e0 !important;\n}\n\n/* Tables */\ntable, thead, tbody, tfoot, tr, td, th {\n  background-color: #262626 !important;\n  color: #e0e0e0 !important;\n  border-color: #404040 !important;\n}\n\n/* Forms */\ninput, textarea, select, button, label, fieldset, legend, option {\n  background-color: #1a1a1a !important;\n  color: #e0e0e0 !important;\n  border-color: #404040 !important;\n}\n\n/* Headings */\nh1, h2, h3, h4, h5, h6 {\n  background-color: #262626 !important;\n  color: #e0e0e0 !important;\n}\n\n/* Links - SUPER AGGRESSIVE override for all link variations */\na, a:link, a:visited, a:active,\na *, a:link *, a:visited *, a:active * {\n  background-color: transparent !important;\n  color: #efa23c !important;\n  text-decoration: none !important;\n}\n\na:hover, a:hover * {\n  background-color: #efa23c !important;\n  color: #262626 !important;\n  text-decoration: none !important;\n}\n\n/* Links in specific containers */\ndiv a, div a:link, div a:visited,\nheader a, header a:link, header a:visited,\nnav a, nav a:link, nav a:visited,\nh1 a, h2 a, h3 a, h4 a, h5 a, h6 a,\nli a, ul a, ol a, p a, span a, section a {\n  background-color: transparent !important;\n  color: #efa23c !important;\n  text-decoration: none !important;\n}\n\n/* Links with classes/IDs - catch everything */\na[class], a[id], a[class] *, a[id] * {\n  background-color: transparent !important;\n  color: #efa23c !important;\n  text-decoration: none !important;\n}\n\n/* Any element with href attribute (catches styled links) */\n[href], [href] * {\n  background-color: transparent !important;\n  color: #efa23c !important;\n  text-decoration: none !important;\n}\n\n[href]:hover, [href]:hover * {\n  background-color: #efa23c !important;\n  color: #262626 !important;\n  text-decoration: none !important;\n}\n\n/* Code blocks - slightly darker */\ncode, pre, kbd, samp {\n  background-color: #1a1a1a !important;\n  color: #e0e0e0 !important;\n}\n\n/* Images - don't force background on images */\nimg, svg, canvas, video {\n  background-color: transparent !important;\n}\n\n/* Buttons - make them visible */\nbutton, input[type=\"button\"], input[type=\"submit\"], input[type=\"reset\"] {\n  background-color: #1a1a1a !important;\n  color: #efa23c !important;\n  border: 1px solid #404040 !important;\n}\n\nbutton:hover, input[type=\"button\"]:hover, input[type=\"submit\"]:hover, input[type=\"reset\"]:hover {\n  background-color: #efa23c !important;\n  color: #262626 !important;\n}\n",
+        "darkSchemeBackgroundColor": "#181a1b",
+        "darkSchemeTextColor": "#e8e6e3",
+        "lightSchemeBackgroundColor": "#dcdad7",
+        "lightSchemeTextColor": "#181a1b",
+        "scrollbarColor": "",
+        "selectionColor": "auto",
+        "styleSystemControls": false,
+        "lightColorScheme": "Default",
+        "darkColorScheme": "Default",
+        "immediateModify": false
+    },
+    "presets": [],
+    "customThemes": [
+        {
+            "builtIn": true,
+            "theme": {
+                "mode": 1,
+                "brightness": 100,
+                "contrast": 100,
+                "grayscale": 0,
+                "sepia": 0,
+                "useFont": false,
+                "fontFamily": "Helvetica Neue",
+                "textStroke": 0,
+                "engine": "cssFilter",
+                "stylesheet": "",
+                "darkSchemeBackgroundColor": "#181a1b",
+                "darkSchemeTextColor": "#e8e6e3",
+                "lightSchemeBackgroundColor": "#dcdad7",
+                "lightSchemeTextColor": "#181a1b",
+                "scrollbarColor": "",
+                "selectionColor": "auto",
+                "styleSystemControls": false,
+                "lightColorScheme": "Default",
+                "darkColorScheme": "Default",
+                "immediateModify": false
+            },
+            "url": [
+                "*.officeapps.live.com"
+            ]
+        },
+        {
+            "builtIn": true,
+            "theme": {
+                "mode": 1,
+                "brightness": 100,
+                "contrast": 100,
+                "grayscale": 0,
+                "sepia": 0,
+                "useFont": false,
+                "fontFamily": "Helvetica Neue",
+                "textStroke": 0,
+                "engine": "cssFilter",
+                "stylesheet": "",
+                "darkSchemeBackgroundColor": "#181a1b",
+                "darkSchemeTextColor": "#e8e6e3",
+                "lightSchemeBackgroundColor": "#dcdad7",
+                "lightSchemeTextColor": "#181a1b",
+                "scrollbarColor": "",
+                "selectionColor": "auto",
+                "styleSystemControls": false,
+                "lightColorScheme": "Default",
+                "darkColorScheme": "Default",
+                "immediateModify": false
+            },
+            "url": [
+                "*.sharepoint.com"
+            ]
+        },
+        {
+            "builtIn": true,
+            "theme": {
+                "mode": 1,
+                "brightness": 100,
+                "contrast": 100,
+                "grayscale": 0,
+                "sepia": 0,
+                "useFont": false,
+                "fontFamily": "Helvetica Neue",
+                "textStroke": 0,
+                "engine": "cssFilter",
+                "stylesheet": "",
+                "darkSchemeBackgroundColor": "#181a1b",
+                "darkSchemeTextColor": "#e8e6e3",
+                "lightSchemeBackgroundColor": "#dcdad7",
+                "lightSchemeTextColor": "#181a1b",
+                "scrollbarColor": "",
+                "selectionColor": "auto",
+                "styleSystemControls": false,
+                "lightColorScheme": "Default",
+                "darkColorScheme": "Default",
+                "immediateModify": false
+            },
+            "url": [
+                "docs.google.com"
+            ]
+        },
+        {
+            "builtIn": true,
+            "theme": {
+                "mode": 1,
+                "brightness": 100,
+                "contrast": 100,
+                "grayscale": 0,
+                "sepia": 0,
+                "useFont": false,
+                "fontFamily": "Helvetica Neue",
+                "textStroke": 0,
+                "engine": "cssFilter",
+                "stylesheet": "",
+                "darkSchemeBackgroundColor": "#181a1b",
+                "darkSchemeTextColor": "#e8e6e3",
+                "lightSchemeBackgroundColor": "#dcdad7",
+                "lightSchemeTextColor": "#181a1b",
+                "scrollbarColor": "",
+                "selectionColor": "auto",
+                "styleSystemControls": false,
+                "lightColorScheme": "Default",
+                "darkColorScheme": "Default",
+                "immediateModify": false
+            },
+            "url": [
+                "onedrive.live.com"
+            ]
+        }
+    ],
+    "enabledByDefault": true,
+    "enabledFor": [],
+    "disabledFor": [
+        "naveen.com",
+        "drive.google.com"
+    ],
+    "changeBrowserTheme": false,
+    "syncSettings": true,
+    "syncSitesFixes": false,
+    "automation": {
+        "behavior": "OnOff",
+        "enabled": false,
+        "mode": ""
+    },
+    "time": {
+        "activation": "18:00",
+        "deactivation": "9:00"
+    },
+    "location": {
+        "latitude": null,
+        "longitude": null
+    },
+    "previewNewDesign": false,
+    "previewNewestDesign": false,
+    "enableForPDF": false,
+    "enableForProtectedPages": false,
+    "enableContextMenus": false,
+    "detectDarkTheme": true,
+    "displayedNews": [
+        "google-docs-bugs"
+    ],
+    "installation": {
+        "date": 1758226583663,
+        "reason": "install",
+        "version": "4.9.110"
+    }
+}
